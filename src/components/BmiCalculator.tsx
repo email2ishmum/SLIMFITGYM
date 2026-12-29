@@ -49,7 +49,7 @@ export function BmiCalculator({ onApplyRecommendation }: BmiCalculatorProps) {
       className="w-full scroll-mt-20 bg-tertiary-fixed/20 py-10 transition-colors duration-200 dark:bg-[#0a0810] lg:py-24"
     >
       <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
-        <div className="mx-auto mb-10 flex max-w-2xl flex-col items-center text-center">
+        <div className="mb-10 flex max-w-2xl flex-col items-start text-left">
           <span className="mb-1 rounded-full bg-surface-container-lowest px-3.5 py-1 font-display text-[12px] leading-[16px] font-bold tracking-wider text-primary uppercase shadow-sm dark:border dark:border-primary-container/30 dark:bg-primary-container/20 dark:text-primary-fixed">
             Instant Wellness Check
           </span>
@@ -203,7 +203,7 @@ export function BmiCalculator({ onApplyRecommendation }: BmiCalculatorProps) {
                     <span className="font-display text-[12px] font-semibold text-surface-container-highest">
                       Healthy target:{' '}
                       <strong className="tabular-nums text-inverse-on-surface">
-                        {result.healthyWeightMinKg} – {result.healthyWeightMaxKg} kg
+                        {result.healthyWeightMinKg} â€“ {result.healthyWeightMaxKg} kg
                       </strong>
                     </span>
                   </div>
@@ -317,7 +317,7 @@ export function BmiCalculator({ onApplyRecommendation }: BmiCalculatorProps) {
                 </div>
 
                 <div className="mt-6 border-t border-surface-container-high/10 pt-5 text-[13px] leading-[20px] text-surface-container-highest">
-                  100% private — your measurements stay strictly on your device and are never
+                  100% private â€” your measurements stay strictly on your device and are never
                   stored unless you choose to share them with our female trainers.
                 </div>
               </div>
