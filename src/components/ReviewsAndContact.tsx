@@ -80,8 +80,8 @@ export function ReviewsAndContact({
       {/* REAL MEMBER REVIEWS SECTION */}
       <section id="reviews" className="w-full scroll-mt-20 bg-surface py-10 lg:py-24">
         <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
-          <div className="mx-auto mb-10 flex max-w-2xl flex-col items-center text-center">
-            <span className="mb-1 rounded-full bg-primary-fixed/40 px-3.5 py-1 font-display text-[12px] leading-[16px] font-bold tracking-wider text-primary uppercase dark:border dark:border-primary-container/30 dark:bg-primary-container/20 dark:text-primary-fixed">
+          <div className="mb-10 flex max-w-2xl flex-col items-start text-left">
+            <span className="studio-section-label">
               Voices of Transformation
             </span>
             <h2 className="mb-1 font-display text-[30px] leading-[36px] font-bold tracking-[-0.015em] text-on-surface lg:text-[40px] lg:leading-[48px] lg:tracking-[-0.02em]">
@@ -148,8 +148,8 @@ export function ReviewsAndContact({
         className="w-full scroll-mt-20 bg-surface-container-low py-10 lg:py-24"
       >
         <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
-          <div className="mx-auto mb-10 flex max-w-2xl flex-col items-center text-center">
-            <span className="mb-1 rounded-full bg-primary-fixed/40 px-3.5 py-1 font-display text-[12px] leading-[16px] font-bold tracking-wider text-primary uppercase dark:border dark:border-primary-container/30 dark:bg-primary-container/20 dark:text-primary-fixed">
+          <div className="mb-10 flex max-w-2xl flex-col items-start text-left">
+            <span className="studio-section-label">
               Start Your Journey
             </span>
             <h2 className="mb-1 font-display text-[30px] leading-[36px] font-bold tracking-[-0.015em] text-on-surface lg:text-[40px] lg:leading-[48px] lg:tracking-[-0.02em]">
@@ -618,8 +618,8 @@ export function ReviewsAndContact({
                     schedule
                   </span>
                   <div>
-                    <p className="font-medium text-inverse-on-surface">Saturday – Thursday</p>
-                    <p className="tabular-nums">7:30 AM – 10:00 PM</p>
+                    <p className="font-medium text-inverse-on-surface">Saturday â€“ Thursday</p>
+                    <p className="tabular-nums">7:30 AM â€“ 10:00 PM</p>
                   </div>
                 </div>
                 <div className="mt-1 flex items-start gap-1.5">
@@ -639,9 +639,9 @@ export function ReviewsAndContact({
           </div>
 
           <div className="flex flex-col items-center justify-between gap-2 border-t border-surface-container-high/10 pt-4 font-display text-[12px] font-bold tracking-[0.05em] text-surface-container-highest sm:flex-row">
-            <p>© 2026 SLIM FIT GYM (Only For Ladies). All rights reserved.</p>
+            <p>Â© 2026 SLIM FIT GYM (Only For Ladies). All rights reserved.</p>
             <p className="text-outline-variant dark:text-white/60">
-              Mirpur-2, Dhaka • 100% Female Protected Space
+              Mirpur-2, Dhaka â€¢ 100% Female Protected Space
             </p>
           </div>
         </div>
