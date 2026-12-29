@@ -44,8 +44,8 @@ export function PricingAndGallery({ onSelectPackage }: PricingAndGalleryProps) {
       {/* MEMBERSHIP & PACKAGES SECTION */}
       <section id="pricing" className="w-full scroll-mt-20 bg-surface py-10 lg:py-24">
         <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
-          <div className="mx-auto mb-10 flex max-w-2xl flex-col items-center text-center">
-            <span className="mb-1 rounded-full bg-primary-fixed/40 px-3.5 py-1 font-display text-[12px] leading-[16px] font-bold tracking-wider text-primary uppercase dark:border dark:border-primary-container/30 dark:bg-primary-container/20 dark:text-primary-fixed">
+          <div className="mb-10 flex max-w-2xl flex-col items-start text-left">
+            <span className="studio-section-label">
               Transparent Value
             </span>
             <h2 className="mb-1 font-display text-[30px] leading-[36px] font-bold tracking-[-0.015em] text-on-surface lg:text-[40px] lg:leading-[48px] lg:tracking-[-0.02em]">
@@ -152,7 +152,7 @@ export function PricingAndGallery({ onSelectPackage }: PricingAndGalleryProps) {
 
                   <button
                     type="button"
-                    aria-label={`Join Now — ${pkg.name}`}
+                    aria-label={`Join Now â€” ${pkg.name}`}
                     onClick={() => onSelectPackage(pkg.selectValue)}
                     className={
                       isDark
@@ -175,8 +175,8 @@ export function PricingAndGallery({ onSelectPackage }: PricingAndGalleryProps) {
         className="w-full scroll-mt-20 bg-surface-container-low py-10 lg:py-24"
       >
         <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
-          <div className="mx-auto mb-10 flex max-w-2xl flex-col items-center text-center">
-            <span className="mb-1 rounded-full bg-primary-fixed/40 px-3.5 py-1 font-display text-[12px] leading-[16px] font-bold tracking-wider text-primary uppercase dark:border dark:border-primary-container/30 dark:bg-primary-container/20 dark:text-primary-fixed">
+          <div className="mb-10 flex max-w-2xl flex-col items-start text-left">
+            <span className="studio-section-label">
               Exclusive Sanctuary Tour
             </span>
             <h2 className="mb-1 font-display text-[30px] leading-[36px] font-bold tracking-[-0.015em] text-on-surface lg:text-[40px] lg:leading-[48px] lg:tracking-[-0.02em]">
